@@ -1,0 +1,19 @@
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    int arr[5] = {10, 20, 30, 40, 50};
+
+    int *p1 = &arr[1];
+    int *p2 = &arr[4];
+
+    if (p1 < p2)
+        cout << "p1 comes before p2" << endl;
+    else
+        cout << "p2 comes before p1" << endl;
+
+    cout << "Difference between pointers: " << p2 - p1;
+
+    return 0;
+}
