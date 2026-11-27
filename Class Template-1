@@ -1,0 +1,54 @@
+#include <iostream>
+using namespace std;
+
+template <class T>
+class Bank
+{
+    T balance;
+
+public:
+    void input()
+    {
+        cout << "Enter balance: ";
+        cin >> balance;
+    }
+
+    void deposit(T amount)
+    {
+        balance += amount;
+    }
+
+    void withdraw(T amount)
+    {
+        if (amount <= balance)
+            balance -= amount;
+        else
+            cout << "Insufficient balance";
+    }
+
+    void display()
+    {
+        cout << "Current balance: " << balance;
+    }
+};
+
+int main()
+{
+    Bank<float> b;
+    float amount;
+
+    b.input();
+
+    cout << "Enter deposit amount: ";
+    cin >> amount;
+    b.deposit(amount);
+
+    cout << "Enter withdrawal amount: ";
+    cin >> amount;
+    b.withdraw(amount);
+
+    b.display();
+
+    return 0;
+}
+}
