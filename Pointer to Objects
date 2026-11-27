@@ -1,0 +1,42 @@
+#include <iostream>
+using namespace std;
+
+class Book
+{
+public:
+    string title, author;
+    float price;
+
+    void input()
+    {
+        cout << "Enter book title: ";
+        cin >> title;
+
+        cout << "Enter author name: ";
+        cin >> author;
+
+        cout << "Enter book price: ";
+        cin >> price;
+    }
+
+    void display()
+    {
+        cout << "\nBook Title: " << title;
+        cout << "\nAuthor: " << author;
+        cout << "\nPrice: " << price;
+    }
+};
+
+int main()
+{
+    Book b;
+    Book *ptr = &b;
+
+    ptr->input();
+    ptr->display();
+
+    return 0;
+}
+
+
+Practical 9: Dynamic Mem
