@@ -1,0 +1,43 @@
+#include <iostream>
+using namespace std;
+
+class Employee
+{
+public:
+    int id;
+    string name;
+    float salary;
+
+    void input()
+    {
+        cout << "Enter employee ID: ";
+        cin >> id;
+
+        cout << "Enter employee name: ";
+        cin >> name;
+
+        cout << "Enter salary: ";
+        cin >> salary;
+    }
+
+    void display()
+    {
+        cout << "\nEmployee ID: " << id;
+        cout << "\nEmployee Name: " << name;
+        cout << "\nSalary: " << salary;
+    }
+};
+
+int main()
+{
+    Employee *ptr = new Employee;
+
+    ptr->input();
+
+    cout << "\nEmployee Details:";
+    ptr->display();
+
+    delete ptr;
+
+    return 0;
+}
